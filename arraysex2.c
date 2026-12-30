@@ -1,0 +1,14 @@
+#include<stdio.h>
+void  main(){
+	int n,i;
+	printf("Enter size of the array: ");
+	scanf("%d",&n);
+	int nums[n];
+	printf("Enter arrayElements : ");
+	for(i=0;i<=n-1;i++){
+		scanf("%d",&nums[i]);
+	}
+	for(i=0;i<=n-1;i++){
+		printf("%d\t ",&nums[i]);
+	}
+}
